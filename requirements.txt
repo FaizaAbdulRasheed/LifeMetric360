@@ -1,0 +1,16 @@
+--find-links https://download.pytorch.org/whl/torch_stable.html
+torch==2.0.1+cpu
+torchvision==0.15.2+cpu
+easyocr
+streamlit
+pandas
+numpy
+plotly
+tensorflow-cpu
+kagglehub
+textblob
+xlsxwriter
+watchdog
+sqlalchemy
+pillow
+vaderSentiment

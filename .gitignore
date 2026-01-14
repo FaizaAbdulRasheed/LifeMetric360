@@ -1,0 +1,14 @@
+# Ignore Virtual Environment
+venv/
+__pycache__/
+
+# Ignore Local Data & Uploads
+data/lifemetric.db
+uploads/
+
+# Ignore Trained Models (Too large for free GitHub)
+models/*.h5
+
+# Ignore IDE settings
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+{'Acne': 0, 'Eczema': 1, 'Healthy': 2, 'Psoriasis': 3}
